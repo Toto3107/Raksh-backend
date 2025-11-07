@@ -1,0 +1,10 @@
+Flask 
+joblib
+numpy
+CORS
+pandas 
+scikit-learn 
+matplotlib 
+seaborn
+jsonify
+flask-cors
